@@ -1,4 +1,4 @@
-# Python To-Do List
+
 A simple Python application to manage daily tasks.
 
 ## Features
