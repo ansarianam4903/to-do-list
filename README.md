@@ -19,5 +19,4 @@ python todo.py
 Anam Ansari
 
 ## License
-MIT License# to-do-list
-A simple Python application that allows users to add, view, and delete daily tasks.
+MIT License
